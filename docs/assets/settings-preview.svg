@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 830" width="1440" height="830" role="img" aria-labelledby="title desc">
+<title id="title">Mira Settings design study for TV</title>
+<desc id="desc">Subtitles is selected in a left navigation panel. A preview of an Arabic caption appears above the primary language, backup language, timing and appearance controls. The primary language has keyboard focus.</desc>
+<defs>
+ <linearGradient id="base" x2="1" y2=".7"><stop stop-color="#1b2940"/><stop offset=".7" stop-color="#0c111d"/><stop offset="1" stop-color="#101621"/></linearGradient>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#374d73"/><stop offset=".68" stop-color="#ba8685"/><stop offset="1" stop-color="#fbc090"/></linearGradient>
+ <linearGradient id="panel" x2=".3" y2="1"><stop stop-color="#ffffff" stop-opacity=".085"/><stop offset="1" stop-color="#ffffff" stop-opacity=".025"/></linearGradient>
+ <clipPath id="scene"><rect x="486" y="154" width="880" height="212" rx="24"/></clipPath>
+</defs>
+<rect width="1440" height="830" rx="34" fill="url(#base)"/>
+<g font-family="Helvetica Neue,Arial,sans-serif" fill="#f7faff">
+<text x="72" y="95" font-size="46" font-weight="650" fill="#f7faff" text-anchor="start">Settings</text>
+<text x="486" y="95" font-size="46" font-weight="650" fill="#f7faff" text-anchor="start">Subtitles</text>
+<text x="1366" y="90" font-size="17" font-weight="600" fill="#b6c5dc" text-anchor="end">MIRA   /   DESIGN PREVIEW</text>
+<rect x="70" y="154" width="361" height="596" rx="28" fill="url(#panel)" stroke="#ffffff" stroke-opacity="0.13"/>
+<rect x="90" y="175" width="321" height="54" rx="27" fill="#152033" stroke="#ffffff" stroke-opacity="0.13"/>
+<path d="M18 10 A8 8 0 1 1 2 10 A8 8 0 1 1 18 10 M16 16 L23 23" transform="translate(113 190)" stroke="#cad6e8" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="154" y="210" font-size="22" font-weight="400" fill="#b6c5dc" text-anchor="start">Find a setting</text>
+<path d="M12 1 A11 11 0 1 0 12 23 A11 11 0 1 0 12 1 M12 1 V23 M16 6 V18 M20 9 V15" transform="translate(113 264)" stroke="#c3d2e5" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="154" y="284" font-size="22" font-weight="400" fill="#d9e3f2" text-anchor="start">Appearance</text>
+<path d="M1 7 L12 1 L23 7 L12 13 Z M1 12 L12 18 L23 12 M1 17 L12 23 L23 17" transform="translate(113 324)" stroke="#c3d2e5" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="154" y="344" font-size="22" font-weight="400" fill="#d9e3f2" text-anchor="start">Sources</text>
+<path d="M5 2 L22 12 L5 22 Z" transform="translate(113 384)" stroke="#c3d2e5" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="154" y="404" font-size="22" font-weight="400" fill="#d9e3f2" text-anchor="start">Playback</text>
+<rect x="90" y="428" width="321" height="55" rx="16" fill="#354f6a" stroke="#96ddff" stroke-opacity="0.48"/>
+<path d="M3 3 H21 Q23 3 23 5 V19 Q23 21 21 21 H3 Q1 21 1 19 V5 Q1 3 3 3 M5 12 H8 M12 12 H19 M5 16 H14 M18 16 H19" transform="translate(113 444)" stroke="#a7e5ff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="154" y="464" font-size="22" font-weight="600" fill="#ffffff" text-anchor="start">Subtitles</text>
+<path d="M17 6 A5 5 0 1 1 7 6 A5 5 0 1 1 17 6 M2 22 Q3 14 12 14 Q21 14 22 22" transform="translate(113 504)" stroke="#c3d2e5" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="154" y="524" font-size="22" font-weight="400" fill="#d9e3f2" text-anchor="start">Accounts</text>
+<path d="M15 4 A3 3 0 1 1 9 4 A3 3 0 1 1 15 4 M2 9 L12 11 L22 9 M12 11 V15 L6 23 M12 15 L18 23" transform="translate(113 564)" stroke="#c3d2e5" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="154" y="584" font-size="22" font-weight="400" fill="#d9e3f2" text-anchor="start">Accessibility</text>
+<path d="M21 9 A9.5 9.5 0 1 0 21 16 M21 2 V9 H14" transform="translate(113 624)" stroke="#c3d2e5" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="154" y="644" font-size="22" font-weight="400" fill="#d9e3f2" text-anchor="start">Updates</text>
+<path d="M23 12 A11 11 0 1 0 1 12 A11 11 0 1 0 23 12 M12 10 V17 M12 6 V6.5" transform="translate(113 684)" stroke="#c3d2e5" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="154" y="704" font-size="22" font-weight="400" fill="#d9e3f2" text-anchor="start">Help &amp; diagnostics</text>
+<g clip-path="url(#scene)">
+<rect x="486" y="154" width="880" height="212" fill="url(#sky)"/>
+<circle cx="1090" cy="249" r="43" fill="#ffdaad"/>
+<path fill="#765e74" d="M486 234L616 208 720 261 792 233 975 286 1134 248 1200 264 1366 183 V366H486Z"/>
+<path fill="#373d56" d="M486 194L644 237 702 229 830 292 1033 308 1235 242 1366 268V366H486Z"/>
+<path fill="#1b2438" d="M486 243L647 276 804 325 991 319 1137 291 1218 299 1366 243V366H486Z"/>
+<path fill="#101925" d="M486 304L810 343 1080 338 1183 325 1366 294V366H486Z"/>
+<rect x="516" y="178" width="118" height="32" rx="16" fill="#111827" fill-opacity=".7"/>
+<rect x="757" y="286" width="338" height="55" rx="12" fill="#050914" fill-opacity=".83"/></g>
+<text x="575" y="200" font-size="15" font-weight="600" fill="#f7faff" text-anchor="middle">PREVIEW</text>
+<text x="926" y="323" font-size="32" font-weight="600" fill="#f7faff" text-anchor="middle">سنصل قبل الغروب</text>
+<rect x="486" y="394" width="880" height="70" rx="18" fill="#f5f9ff" stroke="#ffffff" stroke-opacity="0.13"/>
+<text x="514" y="438" font-size="24" font-weight="600" fill="#0f1829" text-anchor="start">Primary language</text>
+<text x="1300" y="438" font-size="23" font-weight="500" fill="#183959" text-anchor="end">Arabic</text>
+<path d="M9 5 L16 12 L9 19" transform="translate(1316 417)" stroke="#183959" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<rect x="486" y="477" width="880" height="70" rx="18" fill="url(#panel)" stroke="#ffffff" stroke-opacity="0.13"/>
+<text x="514" y="521" font-size="24" font-weight="500" fill="#eef4ff" text-anchor="start">Backup language</text>
+<text x="1300" y="521" font-size="23" font-weight="500" fill="#c1d5ed" text-anchor="end">English</text>
+<path d="M9 5 L16 12 L9 19" transform="translate(1316 500)" stroke="#b0c2dc" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<rect x="486" y="560" width="880" height="70" rx="18" fill="url(#panel)" stroke="#ffffff" stroke-opacity="0.13"/>
+<text x="514" y="604" font-size="24" font-weight="500" fill="#eef4ff" text-anchor="start">Automatic timing</text>
+<text x="1300" y="604" font-size="23" font-weight="500" fill="#c1d5ed" text-anchor="end">When matched</text>
+<path d="M9 5 L16 12 L9 19" transform="translate(1316 583)" stroke="#b0c2dc" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<rect x="486" y="643" width="880" height="70" rx="18" fill="url(#panel)" stroke="#ffffff" stroke-opacity="0.13"/>
+<text x="514" y="687" font-size="24" font-weight="500" fill="#eef4ff" text-anchor="start">Subtitle style</text>
+<text x="1300" y="687" font-size="23" font-weight="500" fill="#c1d5ed" text-anchor="end">Custom</text>
+<path d="M9 5 L16 12 L9 19" transform="translate(1316 666)" stroke="#b0c2dc" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="488" y="748" font-size="21" font-weight="400" fill="#b6c5dc" text-anchor="start">If Arabic is unavailable, Mira will look for English.</text>
+</g></svg>
