@@ -48,3 +48,9 @@ Mac checks on opening and hourly while running, verifies the download and offers
 
 The shared GitHub update feed contains independent versions for all platforms. GitHub Latest stays on the current TV release for compatibility with older TV apps. Use the [download table](../README.md#download) to choose your package.
 
+
+## Layouts and controls
+
+Start with Original Mira for familiar shelves and direct access to playback. Other builds offer variations with translucent panels, featured artwork, a cinema layout, or a denser library. Names and available controls vary by platform. The [design checklist](../MIRA-IMPROVEMENT-ROADMAP.md) describes planned coverage across the five layouts.
+
+For subtitle problems, compare the title, episode and release before changing timing. If all dialogue is consistently early or late, adjust the offset. If dialogue drifts further apart over time, try a track for the same cut and frame rate. A fixed offset cannot correct a growing difference.

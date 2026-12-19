@@ -23,3 +23,27 @@ The default media URL deliberately returns 404 to test player recovery. Pass `--
 Record build, model, OS, cold or warm launch, time to first usable source, final provider completion, first video frame and whether Back restores the episode and focus. Test short taps and held remote input separately. Record failures as well as successful runs. Use the same title, connection and display settings for comparisons.
 
 For a release, run `python3 tools/check-docs.py`, `python3 tools/check-fixture.py` and `python3 tools/check-release-channel.py`. The last check needs GitHub CLI access. See the [release checklist](../MIRA-RELEASE-GUIDE.md).
+
+## Check the Mac player
+
+Run `python3 tools/check-mac-captions.py /Applications/Mira.app` with a trusted Mac build and a matching Python architecture. The check creates a temporary local video, loads the bundled player, compares Arabic and English captions at 1, 4 and 7 seconds, seeks backward and resumes. The player runs without visible output. Check font shaping, audio and real dialogue sync separately on the device.
+
+## Check a personal list
+
+Run `python3 tools/check-personal-list.py mira-personal-imdb.json` locally before importing a TV list. The checker reports counts and row numbers. It does not connect to any provider or print your titles. Keep the file out of code reviews and public issue reports.
+
+## Measure remote navigation
+
+Use the same device, refresh rate, Home layout and artwork cache for each run. Record the first launch after installation separately. For warm runs, let the Home rows load and focus Search. With just the intended test device connected to ADB, run the following commands.
+
+```sh
+adb shell dumpsys gfxinfo app.mira.tv reset >/dev/null
+adb shell input keyevent 20 20 20 20 20 20 20 20 20
+sleep 1
+adb shell input keyevent 19 19 19 19 19 19 19 19 19
+sleep 1
+adb shell dumpsys gfxinfo app.mira.tv > run1.txt
+python3 tools/check-tv-frames.py run1.txt
+```
+
+Repeat with separate filenames. Pass all files in run order to the checker. Share the resulting table and describe where focus landed. Keep raw captures local. The table describes rendering only. Use the physical remote separately to check held input, accidental repeats and the delay before focus moves. A short run cannot establish sustained frame rate.

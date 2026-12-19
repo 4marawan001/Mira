@@ -20,6 +20,8 @@ The IPA requires sideload signing. The Mac DMGs are ad-hoc signed and require ma
 
 ## Preview releases
 
+**Mac · Apple silicon · [Preview 206](https://github.com/4marawan001/Mira/releases/tag/v0.6.3-preview.1)** · Retry a single provider, recover more Arabic tracks and see separate episode and series links. [Download DMG](https://github.com/4marawan001/Mira/releases/download/v0.6.3-preview.1/Mira-macOS-206-arm64.dmg)
+
 **Optional TV preview, build 210** Open **Downloader by AFTVnews**, enter **`6346914`**, and select **Go**. [Downloader link](https://aftv.news/6346914) · [Build 210 release notes and APK](https://github.com/4marawan001/Mira/releases/tag/v0.6.2-tv.210) · [TV installation and compatibility](docs/INSTALL.md#fire-tv-and-android-tv)
 
 [Browse all releases](https://github.com/4marawan001/Mira/releases) · Check the build number before installing. Each Downloader code points to one specific APK.

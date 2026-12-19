@@ -4,6 +4,13 @@
 
 The [Mira 0.6.2 release](https://github.com/4marawan001/Mira/releases/tag/v0.6.2) includes TV build 209, Mac build 203, and mobile build 204. Some packages display a preview version label. Use the build number to confirm the installed version.
 
+## Optional Mac preview
+
+1. On an Apple silicon Mac, open the [206 release](https://github.com/4marawan001/Mira/releases/tag/v0.6.3-preview.1) and download **Mira-macOS-206-arm64.dmg**. The stable Intel build remains 203.
+2. Quit Mira, open the disk image and drag Mira into Applications. Keep your previous installer and existing profile data.
+3. Open Mira and check for **0.6.3-preview.1 · build 206**. In Watch Options, try **Retry** on a provider that returned no results. Other providers should keep their rows.
+4. Use the stable release page for normal updates. This preview has its own checksum manifest.
+
 ## iPhone
 
 For an update, leave Mira installed and keep its existing Apple ID and bundle/signing options.
