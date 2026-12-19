@@ -5,8 +5,6 @@
 
 ## Download
 
-**Latest TV preview, build 210:** Open **Downloader by AFTVnews**, enter **`6346914`**, and select **Go**. [Downloader link](https://aftv.news/6346914) · [Build 210 release notes and APK](https://github.com/4marawan001/Mira/releases/tag/v0.6.2-tv.210) · [TV installation and compatibility](docs/INSTALL.md#fire-tv-and-android-tv)
-
 The table below lists the stable downloads. TV build 209 uses Downloader code [`8262801`](https://aftv.news/8262801).
 
 | Device | Build | Installer |
@@ -20,6 +18,12 @@ The IPA requires sideload signing. The Mac DMGs are ad-hoc signed and require ma
 
 [Release notes and assets](https://github.com/4marawan001/Mira/releases/tag/v0.6.2) · [SHA-256 checksums](https://github.com/4marawan001/Mira/releases/download/v0.6.2/SHA256SUMS.txt) · [Update manifest](https://github.com/4marawan001/Mira/releases/latest/download/mira-updates.json)
 
+## Preview releases
+
+**Optional TV preview, build 210** Open **Downloader by AFTVnews**, enter **`6346914`**, and select **Go**. [Downloader link](https://aftv.news/6346914) · [Build 210 release notes and APK](https://github.com/4marawan001/Mira/releases/tag/v0.6.2-tv.210) · [TV installation and compatibility](docs/INSTALL.md#fire-tv-and-android-tv)
+
+[Browse all releases](https://github.com/4marawan001/Mira/releases) · Check the build number before installing. Each Downloader code points to one specific APK.
+
 ## Inside Mira
 
 ![Mira Home on Mac](docs/assets/home.jpg)
@@ -32,6 +36,12 @@ The IPA requires sideload signing. The Mac DMGs are ad-hoc signed and require ma
 - Customize the layout, accent, and app icon. TV layouts support remote navigation.
 
 [Playback, subtitles, and appearance](docs/FEATURES.md)
+
+## Roadmap
+
+Start with the [190-step roadmap](MIRA-IMPROVEMENT-ROADMAP.md) to see what is planned for Watch Options, Arabic and English subtitles, TV navigation, and the five layouts. The [testing status](docs/STATUS.md) records what has been checked on each platform.
+
+[Report a problem](https://github.com/4marawan001/Mira/issues/new/choose) · [Run the test add-on](docs/TESTING.md) · [Prepare a release](MIRA-RELEASE-GUIDE.md)
 
 ## Updates and support
 

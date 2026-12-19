@@ -11,6 +11,9 @@
 | Understand quality, subtitles or previews | [Using Mira](FEATURES.md) |
 | See what is tested and what is pending | [Current status](STATUS.md) |
 | Build, inspect source or publish an update | [Build and release process](RELEASING.md) |
+| Review planned features and design | [Roadmap](../MIRA-IMPROVEMENT-ROADMAP.md) |
+| Reproduce provider failures locally | [Test add-on](TESTING.md) |
+| Check a release before publication | [Release checklist](../MIRA-RELEASE-GUIDE.md) |
 
 ## Current release
 

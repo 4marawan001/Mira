@@ -6,7 +6,7 @@ import re
 import sys
 
 ROOT = Path(__file__).resolve().parents[1]
-PAGES = [ROOT / 'README.md', *(ROOT / 'docs').glob('*.md'), ROOT / 'updates/README.md', ROOT / 'updates/182/SOURCE.md']
+PAGES = [ROOT / 'README.md', *ROOT.glob('MIRA-*.md'), *(ROOT / 'docs').glob('*.md'), ROOT / 'updates/README.md', ROOT / 'updates/182/SOURCE.md']
 errors = []
 checked = 0
 
@@ -56,6 +56,18 @@ for page in (ROOT / 'README.md', ROOT / 'docs/INSTALL.md'):
     for code in ('6346914', '8262801'):
         if f'https://aftv.news/{code}' not in body:
             errors.append(f'{page.relative_to(ROOT)}: missing Downloader code {code}')
+roadmap = (ROOT / 'MIRA-IMPROVEMENT-ROADMAP.md').read_text()
+if [int(i) for i in re.findall(r'^(\d+)\. ', roadmap, re.M)] != list(range(1, 191)):
+    errors.append('Roadmap steps must be 1 through 190 in order')
+for link in re.findall(r'\]\((https://github.com/4marawan001/Mira/releases/download/[^)]+)\)', readme):
+    if ' ' in link or link.count('/') != 8:
+        errors.append('Malformed release link ' + link)
+for path in (ROOT / '.github/ISSUE_TEMPLATE').glob('*.yml'):
+    import json
+    form = json.loads(path.read_text())
+    ids = [row['id'] for row in form['body'] if 'id' in row]
+    if len(set(ids)) != len(ids) or not {'device', 'build', 'steps', 'expected', 'actual'} <= set(ids):
+        errors.append(f'Invalid issue fields in {path.name}')
 if errors:
     print('\n'.join(errors))
     sys.exit(1)

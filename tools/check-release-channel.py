@@ -72,6 +72,18 @@ def main():
             assert info["CFBundleIdentifier"] == "com.nuvio.media", "Wrong iPhone app"
             assert str(info["CFBundleVersion"]) == str(ios["build"]), "IPA build number mismatch"
             assert info["CFBundleShortVersionString"] == ios["version"], "IPA version mismatch"
+    # Compare every direct README download, including packages outside the shared feed.
+    readme = (Path(__file__).resolve().parents[1] / "README.md").read_text()
+    advertised = set(re.findall(r"https://github.com/4marawan001/Mira/releases/download/([A-Za-z0-9._+-]+)/([A-Za-z0-9._+-]+)", readme))
+    assert advertised, "No public downloads found"
+    for release_tag, filename in sorted(advertised):
+        if release_tag not in releases:
+            releases[release_tag] = api(f"repos/{REPO}/releases/tags/{release_tag}")
+        public = releases[release_tag]
+        assert not public["draft"], f"Unpublished release {release_tag}"
+        assert any(a["name"] == filename and a["state"] == "uploaded" and a["size"] > 0
+                   for a in public["assets"]), f"Missing download {release_tag}/{filename}"
+    print(f"Verified {len(advertised)} public README downloads")
     print("Verified iPhone internal bundle identity and version")
     tv = feed["artifacts"]["firetv"]
     assert tv["url"].split("/")[-2] == latest["tag_name"], "Latest must contain the current TV APK"

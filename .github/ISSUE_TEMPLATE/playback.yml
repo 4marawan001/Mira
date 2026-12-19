@@ -1,0 +1,68 @@
+{
+  "name": "Playback",
+  "description": "Does it fail before video starts, during playback, or after seeking?",
+  "title": "[Playback] ",
+  "body": [
+    {
+      "type": "markdown",
+      "attributes": {
+        "value": "This report is public. Remove private URLs, tokens, account details, and identifying information from text and screenshots."
+      }
+    },
+    {
+      "type": "input",
+      "id": "device",
+      "attributes": {
+        "label": "Device and OS",
+        "description": "Include the model and OS version."
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "input",
+      "id": "build",
+      "attributes": {
+        "label": "Mira build",
+        "description": "Find it in Settings or use the package filename."
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "steps",
+      "attributes": {
+        "label": "Steps to reproduce",
+        "description": "Does it fail before video starts, during playback, or after seeking?"
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "expected",
+      "attributes": {
+        "label": "Expected behavior",
+        "description": "What should have happened?"
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "actual",
+      "attributes": {
+        "label": "Actual behavior",
+        "description": "What happened instead? Include any error with private details removed."
+      },
+      "validations": {
+        "required": true
+      }
+    }
+  ]
+}

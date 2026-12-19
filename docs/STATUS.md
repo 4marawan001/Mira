@@ -4,6 +4,18 @@
 
 [Mira 0.6.2](https://github.com/4marawan001/Mira/releases/tag/v0.6.2) is the current stable-channel release. It distributes the same binaries as the 0.6.2 preview. Published build numbers are **209** for TV, **203** for Mac, and **204** for mobile.
 
+## Stable verification matrix
+
+| Platform | Build | Checked | Still to verify |
+| --- | ---: | --- | --- |
+| Fire TV | 209 | Installed build read on Fire TV Stick, Home launch and directional taps | Held remote, standby recovery, sustained frame pacing |
+| Android TV | 209 | Shared TV package | Upgrade, remote and playback on Android TV hardware |
+| Android phone and tablet | 204 | Published APK inventory | Touch, rotation and playback on hardware |
+| iPhone | 204 | Bundle ID and version in shared feed, simulator layout | Signing renewal, AirPlay and playback on hardware |
+| iPad | 204 | Universal package and simulator layout | Hardware playback, external display and split view |
+| Apple silicon Mac | 203 | Runtime and local clip | Upgrade, real provider playback and subtitles |
+| Intel Mac | 203 | Intel package under Rosetta | Native Intel hardware |
+
 ## TV
 
 [Build 210](https://github.com/4marawan001/Mira/releases/tag/v0.6.2-tv.210) is a manual-install preview with a four-second update toast and update controls in Settings. The 15 targeted updater tests passed. Physical TV verification is pending.
