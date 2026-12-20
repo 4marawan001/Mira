@@ -2,6 +2,7 @@
 """Exercise seek, timed Arabic and English SRT cues and resume in Mira's Mac runtime."""
 from pathlib import Path
 import argparse
+import runpy
 import tempfile
 import ctypes as c
 import time
@@ -56,6 +57,7 @@ def main():
                 return
             time.sleep(0.035)
         raise TimeoutError((read('time-pos'), read('sub-text'), read('track-list/count')))
+    captions = runpy.run_path(str(Path(__file__).with_name("fixture-addon.py")))["caption"]
     for (lang, labels) in [('ar', ['البداية', 'المنتصف', 'النهاية']), ('en', ['Start', 'Middle', 'End'])]:
         sub = wd / ('sample.' + lang + '.srt')
         sub.write_text(''.join((f'{i + 1}\n00:00:0{t},100 --> 00:00:0{t + 1},900\n{label}\n\n' for (i, (t, label)) in enumerate(zip([0, 3, 6], labels)))))
@@ -80,6 +82,21 @@ def main():
             send('set', 'pause', 'no')
             waitfor(lambda : float(read('time-pos') or '0') > 1.4)
             print(lang, 'seek and resume OK', flush=True)
+            send('set', 'pause', 'yes')
+            # Swap to another track at the same position. Old text must disappear.
+            other, middle = ('en', 'Middle') if lang == 'ar' else ('ar', 'المنتصف')
+            for episode in (1, 2):
+                track = wd / f'{other}-{episode}.vtt'
+                track.write_text(captions('/' + track.name), encoding='utf-8')
+                send('sub-add', str(track), 'select')
+                send('seek', '4', 'absolute+exact')
+                expected = f"{middle} · {'Episode' if other == 'en' else 'الحلقة'} {episode}"
+                waitfor(lambda: read('sub-text') == expected)
+                send('seek', '5.5', 'absolute+exact')
+                waitfor(lambda: abs(float(read('time-pos') or '-2') - 5.5) < .15 and not read('sub-text'))
+                send('seek', '4', 'absolute+exact')
+                waitfor(lambda: read('sub-text') == expected)
+            print(lang, 'to', other, 'WebVTT switch, episode change and gap OK', flush=True)
         finally:
             destroy(handle)
     folder.cleanup()

@@ -16,7 +16,11 @@ Use a separate test profile with sync off. The fixture binds to this computer on
 | offline | HTTP 503 for streams and subtitles |
 | notice | External setup page with no direct media |
 
-The default media URL deliberately returns 404 to test player recovery. Pass `--media` with a public MP4 you control to test successful playback. The two tiny captions check rendering only. Test synchronization with known dialogue at the start, middle and end of a matching release.
+The default media URL deliberately returns 404 to test player recovery. Pass `--media` with a public MP4 you control to test successful playback. The English and Arabic sample tracks show three cues around 1, 4 and 7 seconds. Seek back to 1 second and confirm the first caption returns.
+
+For episode identity, search **تجربة** in the series catalog. Open **First light**, then **Last light**. The source label changes from S01E01 to S01E02. The subtitle file and all three captions identify the selected episode. Returning to **First light** should restore episode 1. Both episodes use the same test video when you supply one. The labels let you check selection and cache behavior independently of the video.
+
+Test synchronization with known dialogue at the start, middle and end of a matching release.
 
 ## Record a run
 
@@ -26,7 +30,7 @@ For a release, run `python3 tools/check-docs.py`, `python3 tools/check-fixture.p
 
 ## Check the Mac player
 
-Run `python3 tools/check-mac-captions.py /Applications/Mira.app` with a trusted Mac build and a matching Python architecture. The check creates a temporary local video, loads the bundled player, compares Arabic and English captions at 1, 4 and 7 seconds, seeks backward and resumes. The player runs without visible output. Check font shaping, audio and real dialogue sync separately on the device.
+Run `python3 tools/check-mac-captions.py /Applications/Mira.app` with a trusted Mac build and a matching Python architecture. The check creates a temporary local video, loads the bundled player, compares Arabic and English captions at 1, 4 and 7 seconds, seeks backward and resumes. It then switches to the other language in WebVTT, changes episode and checks the gap between cues for stale text. The player runs without visible output. Check font shaping, audio and real dialogue sync separately on the device.
 
 ## Check a personal list
 
@@ -47,3 +51,11 @@ python3 tools/check-tv-frames.py run1.txt
 ```
 
 Repeat with separate filenames. Pass all files in run order to the checker. Share the resulting table and describe where focus landed. Keep raw captures local. The table describes rendering only. Use the physical remote separately to check held input, accidental repeats and the delay before focus moves. A short run cannot establish sustained frame rate.
+
+## Check Settings on TV build 214
+
+1. Open Settings. Move through Watch, Subtitles and Personalize with Up and Down. Confirm a tap moves once and a held button stops at the end.
+2. Enter Subtitles with Select or the arrow toward the panel. Open Primary language, cancel, then check that focus returns to that row and the value remains unchanged.
+3. Select Arabic and English as primary and backup, then change the size. Compare the preview with a real subtitle. Automatic sync needs a matching reference. Verify manual offset and reset independently.
+4. Press Back once to return to the category and once more to exit. Reopen Settings and check that preferences survived.
+5. Repeat with the Arabic app language. The category rail moves to the right and Left enters the panel. Check larger text, external player mode and every layout. Restore your test preferences when done.

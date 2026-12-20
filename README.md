@@ -46,9 +46,11 @@ Connect your add-ons, search a catalog, open a title and choose a source. Availa
 
 ### Settings
 
-![Proposed Mira TV Settings with the Subtitles category selected, an Arabic caption preview and focus on Primary language](docs/assets/settings-preview.svg)
+![Mira TV with the Subtitles panel open and focus on Primary language](docs/assets/settings-tv-214.png)
 
-*Design study for TV. The selected category stays blue while the white row shows exactly what Select will open. This screen has not shipped.*
+**TV build 214 preview** · Press Select to open a section. Back returns to its category. The sample uses the saved caption style and a local scene. [See the right-to-left layout](docs/assets/settings-tv-214-ar.png).
+
+*Rendered offscreen from the Settings code with example values. Physical remote and playback checks are pending.*
 
 Open Settings from one predictable place on every layout. Keep profile management here so Home can open without an avatar blocking the first shelf. Show the current value beside each control. Let the user search for a familiar term, change one thing, preview the result and go Back without losing their position.
 
