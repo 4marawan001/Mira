@@ -102,7 +102,9 @@ Each Downloader code points to its named build. See [TV validation and known iss
 
 ## Android phone and tablet
 
-Choose the APK matching your device from the [download table](../README.md#download). ARM64 fits most current phones and tablets. Open the APK on the device and review the installer prompts. For an update, install over your existing copy with the same signing identity and confirm **build 204** in Mira.
+For [handheld preview 210](https://github.com/4marawan001/Mira/releases/tag/v0.6.2-android.210), download **Mira-Android-210-arm64-v8a.apk** on a compatible ARM64 device. The same page includes ARMv7, x86 and x86_64. Check the prefix before you install. Files beginning with **Mira-FireTV** use a remote-control layout.
+
+For stable build 204, choose the APK matching your device from the [download table](../README.md#download). ARM64 fits most current phones and tablets. Open the APK on the device and review the installer prompts. For an update, install over your existing copy with the same signing identity and confirm **build 204** in Mira.
 
 ## Verify a download or report a problem
 

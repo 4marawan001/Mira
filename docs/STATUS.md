@@ -36,6 +36,10 @@ Build 203 passed native runtime checks on Apple silicon and under Rosetta for th
 
 ## Mobile
 
+[Android handheld preview 210](https://github.com/4marawan001/Mira/releases/tag/v0.6.2-android.210) passed 81 host tests. All four release APKs match the published 204 signing certificate. Physical installation, touch, rotation, provider playback and subtitle rendering are pending.
+
+The iOS 210 debug target compiled for the arm64 iPhone and iPad simulator. The build machine had no installed iOS simulator runtime, so the new UI has no iOS runtime verification. The shared IPA remains at 204.
+
 Build 204 passed iPhone/iPad package checks and simulator layout checks. Physical installation, playback, and sustained performance remain open across the mobile packages. iPhone and iPad share one IPA with a minimum OS version of 16.1. [Mobile validation](https://github.com/4marawan001/Mira/releases/download/v0.6.2/VALIDATION.md)
 
 ## Subtitles and interfaces

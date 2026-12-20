@@ -24,6 +24,8 @@ The IPA requires sideload signing. The Mac DMGs are ad-hoc signed and require ma
 
 **TV · [Preview 214](https://github.com/4marawan001/Mira/releases/tag/v0.6.2-tv.214)** · New Settings, English and Arabic caption previews, and a fix for a wrong-series link in Continue Watching. [Download universal APK](https://github.com/4marawan001/Mira/releases/download/v0.6.2-tv.214/Mira-FireTV-214-universal.apk)
 
+**Android phone and tablet · [Preview 210](https://github.com/4marawan001/Mira/releases/tag/v0.6.2-android.210)** · Subtitle styling preview, glass Settings and source retries. [Download ARM64 APK](https://github.com/4marawan001/Mira/releases/download/v0.6.2-android.210/Mira-Android-210-arm64-v8a.apk) · Other architectures on the release page.
+
 **Earlier TV preview, build 210** · Open **Downloader by AFTVnews**, enter **`6346914`**, and select **Go**. [Downloader link](https://aftv.news/6346914) · [Build 210 release notes and APK](https://github.com/4marawan001/Mira/releases/tag/v0.6.2-tv.210) · [TV installation and compatibility](docs/INSTALL.md#fire-tv-and-android-tv)
 
 [Browse all releases](https://github.com/4marawan001/Mira/releases) · Check the build number before installing. Each Downloader code points to one specific APK.

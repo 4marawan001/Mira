@@ -38,6 +38,10 @@ Run `python3 tools/check-personal-list.py mira-personal-imdb.json` locally befor
 
 ## Measure remote navigation
 
+For a guarded warm run, open Mira Home on an authorized test device and focus Search. Run `python3 tools/record-tv-taps.py --serial DEVICE --build 214` with the connected ADB serial. This command checks the build, resets the Mira graphics counters, sends nine Down and nine Up taps, and prints only aggregate measurements. It checks the foreground app before each group. It cannot tell which screen is open within Mira. Verify the start and end focus yourself. Run `python3 tools/check-tv-taps.py` to test the script offline without touching a TV.
+
+Repeat three times per build under matching conditions. Compare jank percentages and high-percentile frame times. Use the physical remote separately for held input. The automated taps cannot measure end-to-end remote latency.
+
 Use the same device, refresh rate, Home layout and artwork cache for each run. Record the first launch after installation separately. For warm runs, let the Home rows load and focus Search. With just the intended test device connected to ADB, run the following commands.
 
 ```sh
