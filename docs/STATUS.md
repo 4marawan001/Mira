@@ -18,6 +18,10 @@
 
 ## TV
 
+[Preview 214](https://github.com/4marawan001/Mira/releases/tag/v0.6.2-tv.214) passed 152 focused tests across 26 suites. Three APKs passed package, build, architecture and signer checks against the build 209 identity. Offscreen Settings checks covered simulated arrows, Select and return to the category rail with five presets, Arabic and enlarged text. The packaging tool spread startup classes across two DEX files. The effect on launch time is unknown.
+
+Physical testing is pending for 214. In the earlier 213 Stick test, a corrected *Mountain Wolves* S1E1 lookup showed the manual episode and series links without the unrelated pack. A single navigation trace recorded 19 janky frames out of 50 and a 150 ms 95th percentile. Different cache and compilation states prevent direct comparison with 209. [Reproduction steps](TESTING.md#check-settings-on-tv-build-214)
+
 [Build 210](https://github.com/4marawan001/Mira/releases/tag/v0.6.2-tv.210) is a manual-install preview with a four-second update toast and update controls in Settings. The 15 targeted updater tests passed. Physical TV verification is pending.
 
 Build 209 restores the earlier TV navigation after the build 208 experiment and keeps the updated source filenames and branding. Fast scrolling can still drop frames. HDR output and sustained frame pacing remain open hardware checks. [TV test results](https://github.com/4marawan001/Mira/releases/download/v0.6.2/VALIDATION.md)

@@ -84,9 +84,17 @@ The former iPhone-only helper link now leads here; helper 1.2.0 supports both de
 This APK requires an Android-based device with Android 7 (API 24) or newer. Amazon devices running Vega OS and Samsung TVs running Tizen need packages for their own operating systems. On a Samsung TV with a compatible Fire TV Stick, do these steps on the Stick’s HDMI input. [Amazon Fire TV operating systems by model](https://developer.amazon.com/docs/fire-tv/fire-os-overview.html)
 
 1. Open **Downloader by AFTVnews** on the TV device.
-2. Enter **6346914** for the latest TV preview (**build 210**) or **8262801** for the stable TV release (**build 209**). Choose **Go**.
+2. For **preview 214**, enter the [universal APK address](https://github.com/4marawan001/Mira/releases/download/v0.6.2-tv.214/Mira-FireTV-214-universal.apk) below. For stable **209**, enter **8262801**. Code **6346914** still downloads preview **210**. Choose **Go**.
 3. When the download finishes, choose **Install**. If the device prompts you for permission to install from Downloader, review and approve that prompt.
 4. Install over the existing copy with the same signing identity to keep its data. Open Mira and confirm the build number in Settings.
+
+**Preview 214 address for Downloader**
+
+```text
+https://github.com/4marawan001/Mira/releases/download/v0.6.2-tv.214/Mira-FireTV-214-universal.apk
+```
+
+After installing, check **Settings → System** for build 214. Fire OS may block installing older builds over a newer release. Keep your existing app data.
 
 [Build 210 Downloader code](https://aftv.news/6346914) · [Build 210 APK](https://github.com/4marawan001/Mira/releases/download/v0.6.2-tv.210/Mira-FireTV-210-universal.apk) · [Build 209 Downloader code](https://aftv.news/8262801) · [Build 209 APK](https://github.com/4marawan001/Mira/releases/download/v0.6.2/Mira-FireTV-209-universal.apk)
 

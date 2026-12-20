@@ -8,6 +8,38 @@ Mira opens in Home. Home, Search and Saved are the main tabs; profile switching 
 
 Search shows results as each source responds. Slow or failed sources do not hold back successful results. View All keeps the same query and requests later pages as you scroll. Duplicate items and endlessly repeated pages are filtered; there is no fixed total-result cap. A provider can still omit matches or lack search and pagination support. Retry retains results that already loaded.
 
+
+## TV preview 214
+
+### Settings and captions
+
+Choose **Subtitles** to set the primary and backup languages, change caption size, or toggle automatic sync. The local sample shows Arabic for Arabic language codes and English otherwise. Choose **Watch → Playback** for detailed rendering options. An external player controls its own rendering.
+
+Press Select or the arrow toward the settings panel. Back returns to the category rail. In Arabic the rail is on the right.
+
+### Personal rankings
+
+The official IMDb charts and your personal list are separate. The preview can read up to 2,500 movies and 2,500 shows from a file you provide. The app preserves file order.
+
+1. Prepare a file called `mira-personal-imdb.json` with schema 1. Use a distinct IMDb title ID per entry. Include at least one movie and one show. The file must fit in 4 MiB.
+2. Check it locally with the [list checker](TESTING.md#check-a-personal-list). Keep your actual file private.
+3. In the personal ranking area, select **Import IMDb list → Choose file**. If your device has no file picker, copy the file to Mira’s external files directory on that device and choose **Import from TV storage**.
+4. Open **Movies** or **TV shows** to browse the imported entries. Use **Official Top 250** for the standard charts.
+
+A minimal example with fictional entries follows.
+
+```json
+{
+  "schema": 1,
+  "movies": [{"id":"tt0000001","title":"Sample movie","year":1993,"rating":7.5,"votes":100}],
+  "shows": [{"id":"tt0000002","title":"Sample show","year":null,"rating":8.1,"votes":80}]
+}
+```
+
+### Broadcaster links
+
+In Watch Options, select **All sources**. For supported episodes of *Mountain Wolves*, the YouTube option opens the episode outside Mira. WATCH IT opens the series page. Its catalog and subscription requirements depend on region. Picking a particular provider hides the extra links.
+
 ## Playback quality
 
 Choose a mode in playback settings. Mira ranks available links from your enabled sources using device capabilities and the metadata those sources supply.
