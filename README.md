@@ -20,7 +20,7 @@ The IPA requires sideload signing. The Mac DMGs are ad-hoc signed and require ma
 
 ## Preview releases
 
-**Mac · Apple silicon · [Preview 206](https://github.com/4marawan001/Mira/releases/tag/v0.6.3-preview.1)** · Retry a single provider, recover more Arabic tracks and see separate episode and series links. [Download DMG](https://github.com/4marawan001/Mira/releases/download/v0.6.3-preview.1/Mira-macOS-206-arm64.dmg)
+**Mac · Apple silicon · [Preview 207](https://github.com/4marawan001/Mira/releases/tag/v0.6.3-preview.2)** · Glass Settings, live subtitle styling and a fix for a mismatched series. [Download DMG](https://github.com/4marawan001/Mira/releases/download/v0.6.3-preview.2/Mira-macOS-207-arm64.dmg)
 
 **TV · [Preview 214](https://github.com/4marawan001/Mira/releases/tag/v0.6.2-tv.214)** · New Settings, English and Arabic caption previews, and a fix for a wrong-series link in Continue Watching. [Download universal APK](https://github.com/4marawan001/Mira/releases/download/v0.6.2-tv.214/Mira-FireTV-214-universal.apk)
 
@@ -47,6 +47,8 @@ Connect your add-ons, search a catalog, open a title and choose a source. Availa
 **The following screens and controls are design targets.** Some features already exist on individual platforms. The [test matrix](docs/STATUS.md) and release notes describe what shipped. The first priority is getting the right episode playing with readable, synchronized subtitles, even when another provider fails.
 
 ### Settings
+
+[Compare the five Mac layouts and both TV reading directions](docs/SETTINGS.md)
 
 ![Mira TV with the Subtitles panel open and focus on Primary language](docs/assets/settings-tv-214.png)
 

@@ -6,6 +6,7 @@
 
 | I want to… | Read |
 | :--- | :--- |
+| Compare all five Settings layouts | [Settings previews](SETTINGS.md) |
 | Install or update Mira on each device | [Installation](INSTALL.md) |
 | Set up automatic downloads and signing refresh on iPhone/iPad | [iPhone/iPad update helper](INSTALL.md#automatic-updates-for-iphone-and-ipad) |
 | Understand quality, subtitles or previews | [Using Mira](FEATURES.md) |

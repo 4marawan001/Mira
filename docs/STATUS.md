@@ -28,6 +28,8 @@ Build 209 restores the earlier TV navigation after the build 208 experiment and 
 
 ## Mac
 
+[Apple silicon preview 207](https://github.com/4marawan001/Mira/releases/tag/v0.6.3-preview.2) passed 105 focused tests. The UI checks exercised five Settings layouts, update and profile actions, and switching caption language without restarting. The mounted DMG passed verification for bundle ID, version, signature and architecture. The included player passed the [caption and seek check](TESTING.md#check-the-mac-player) in Arabic and English, including switching from SRT to WebVTT and clearing text between cues. The tests used synthetic media. A real upgrade and dialogue synchronization still need verification.
+
 [Apple silicon preview 206](https://github.com/4marawan001/Mira/releases/tag/v0.6.3-preview.1) passed 94 focused tests and mounted DMG, ad-hoc signature and native playback engine checks. A local synthetic clip returned the expected Arabic and English cues at three positions and resumed after seeking backward. This test ran without picture or audio output. In-place upgrade and full-length provider playback remain open. One add-on returned a different series for *Mountain Wolves* S1E1 in a TV test. In Mac preview 206, choose **Episode 1 on YouTube** manually if the provider shows *Wadi El Zeaab* or *Kurtlar Vadisi*.
 
 Build 203 passed native runtime checks on Apple silicon and under Rosetta for the Intel package. A local clip displayed moving video and seek controls. Physical Intel, provider playback, and dialogue subtitle checks remain open. The preview label can cause the updater to offer 0.6.2 again even when build 203 is installed. [Release limitations](https://github.com/4marawan001/Mira/releases/tag/v0.6.2#known-limitations)
